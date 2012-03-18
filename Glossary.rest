@@ -4,4 +4,5 @@
 context         环境
 request         请求
 response        响应
+teardown        卸载
 =============== ===============
