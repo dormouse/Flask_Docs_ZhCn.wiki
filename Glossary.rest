@@ -9,6 +9,7 @@ favicon             页面图标
 fork                派生                     
 request             请求
 response            响应
+serialize           序列化
 session             会话
 teardown            崩溃
 ==================  ===============
