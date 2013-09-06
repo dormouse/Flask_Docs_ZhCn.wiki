@@ -2,24 +2,14 @@
 英文                中文
 ==================  ===============
 collection(nosql)   集合
-
 commit              提交
-
 context             环境
-
 document(nosql)     文档
-
 favicon             页面图标
-
 fork                派生
-
 request             请求
-
 response            响应
-
 serialize           序列化
-
 session             会话
-
 teardown            解散
 ==================  ===============
