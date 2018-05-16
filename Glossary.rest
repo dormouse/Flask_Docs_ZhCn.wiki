@@ -3,7 +3,7 @@
 ==================  ===============
 collection(nosql)   集合
 commit              提交
-context             环境
+context             情境
 document(nosql)     文档
 favicon             页面图标
 fork                派生
