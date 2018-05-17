@@ -11,5 +11,5 @@ request             请求
 response            响应
 serialize           序列化
 session             会话
-teardown            解散
+teardown            拆卸
 ==================  ===============
